@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Interest Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>SIMPLE INTEREST CALCULATOR</h1>
+
+        <div class="input-group">
+            <label>Principal Amount (P):</label>
+            <input type="number" id="principal" placeholder="Enter principal amount">
+        </div>
+
+        <div class="input-group">
+            <label>Rate of Interest (R %):</label>
+            <input type="number" id="rate" placeholder="Enter rate of interest">
+        </div>
+
+        <div class="input-group">
+            <label>Time (T in years):</label>
+            <input type="number" id="time" placeholder="Enter time in years">
+        </div>
+
+        <button onclick="calculateSI()">CALCULATE</button>
+
+        <div class="result">
+            <p>Simple Interest (SI): ₦<span id="si">0.00</span></p>
+            <p>Total Amount (A): ₦<span id="amount">0.00</span></p>
+        </div>
+
+        <div class="formula">
+            <p><strong>Formula:</strong></p>
+            <p>SI = (P × R × T) / 100</p>
+            <p>A = P + SI</p>
+        </div>
+    </div>
+
+</body>
+</html>
